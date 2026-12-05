@@ -13,3 +13,12 @@
 [submodule "w3f_072"]
 	path = w3f_072
 	url = git@github.com:w3f/jamtestvectors.git
+[submodule "jam-conformance-test-vectors_072"]
+	path = jam-conformance-test-vectors_072
+	url = git@github.com:jam-conformance/jam-test-vectors.git
+[submodule "jam-conformance-test-vectors_080"]
+	path = jam-conformance-test-vectors_080
+	url = git@github.com:jam-conformance/jam-test-vectors.git
+[submodule "jam-conformance-test-vectors_081"]
+	path = jam-conformance-test-vectors_081
+	url = git@github.com:jam-conformance/jam-test-vectors.git
